@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>教材sample</title>
+  <link href="css/kadai.css" rel="stylesheet" type="text/css">
+  <script src="js/test.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>関連装置について</h1>
+    <p id="menu">menu</p> <!-- メニュー表示切替 -->
+  </header>
+
+  <!-- ナビゲーションメニュー -->
+  <nav id="nav" class="navi">
+    <ul>
+      <li><a href="index.html">１．ホーム</a></li>
+      <li><a href="osi_TCPIP.html">２．OSI参照モデル・TCP/IP基礎</a></li>
+      <li><a href="layer_yakuwari.html">３．各層ごとの役割</a></li>
+	  <li><a href="protocol.html">４．主要プロトコル</a></li>
+	  <li><a href="keisan.html">５．伝送効率（計算）</a></li>
+	  <li><a href="test_kakunin.html">６．確認テスト</a></li>
+	  <li><a href="kanrensouti.html">７．関連装置</a></li>
+    </ul>
+  </nav>
+
+  <!-- メニュー背景 -->
+  <div id="back" class="menu-background"></div>
+
+  <!-- 以下、必要に応じて main などを追加 -->
+  <main>
+	<article>
+		<h2>今回学ぶこと</h2>
+		<p>✓各層で扱われる装置<br>
+		</p>
+	</article>
+
+	<section>
+		<h3>スイッチングハブについて</h3>
+		<p>詳細：教科書P131～</p>
+		<p>スイッチングハブとは、データリンク層で機能する装置です。<br></p>
+		<p>働きとしては、<br>
+		①各ポートにどのPCがつながっているかを覚える<br>
+		②あるPCからデータが届いたら、宛先を確認<br>
+		③テーブル（表のようなもの）を見て、必要なポートだけにデータを送る<br>
+		が一番基礎的な働きになっています。このとき、スイッチングハブは、MACアドレスというものを見て確認しています。</p>
+
+		<p>始める場合は緑の旗を押してください。</p>
+		<iframe src="https://scratch.mit.edu/projects/1214297335/embed" allowtransparency="true" width="776" height="643.2" frameborder="0" scrolling="no" allowfullscreen></iframe>
+	
+	</section>
+	
+
+	
+		<section>
+			<h3>ルータについて</h3>
+			<p>詳細：教科書P137～</p>
+			<p>ルータとは、ネットワーク層で動作する装置です。<br></p>
+			<p>働きとしては、<br>
+			①違うネットワーク同士の門番のような役割<br>
+			②あるPCからデータが届いたら、宛先を確認、「どの道を通せば一番早く、確実に届くか」を判断<br>
+			③適切な出口から次のルータやネットワークに情報を転送<br>
+			が一番基礎的な働きになっています。このとき、ルータは、IPアドレスというものを見て確認しています。</p>
+			
+			<p>始める場合は緑の旗を押してください。</p>
+			<iframe src="https://scratch.mit.edu/projects/1215998354/embed" allowtransparency="true" width="776" height="643.2" frameborder="0" scrolling="no" allowfullscreen></iframe>
+		</section>
+	
+  </main>
+
+</body>
+</html>
